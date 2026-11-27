@@ -7,3 +7,21 @@ secure_boot_signing_key.pem
 *.pem
 .DS_Store
 log/
+# Private signing keys
+*.pem
+*.key
+
+# Local credentials
+.env
+secrets.h
+
+# Build artifacts
+build/
+
+# Editor cache
+.cache/
+
+# macOS generated files
+.DS_Store
+
+offline_tests/

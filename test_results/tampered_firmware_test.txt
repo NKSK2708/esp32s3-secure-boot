@@ -1,0 +1,4 @@
+espsecure.py v4.13.0
+Signature block 0 is valid (RSA).
+
+A fatal error occurred: Signature block image digest does not match the actual image digest b'\\\xe6\xce\xe0\x96\x87q\xd2\x11\x00\xa6(\x8e`Ea"\x85[\xf0D\t#\xac\xf3\x1d\xff\xd0,J_o'. Expected b"\x10n\xa2B\xa9\x155T\xfa\xdb.\x806\x9f\x85\xed.\xab7)(\xe3'\xecE%Z\x8b\x0f\xb4\x93\xef".
